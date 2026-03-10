@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "export:forms": "node export_forms_responses.js"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
